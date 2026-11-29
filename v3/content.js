@@ -114,6 +114,7 @@ he: {
   a_btn: 'תפריט נגישות', a_t: 'נגישות', a_big: 'הגדלת טקסט', a_con: 'ניגודיות גבוהה', a_links: 'הדגשת קישורים', a_still: 'עצירת אנימציות', a_reset: 'איפוס',
   foot: 'רועי יהודה · מייסד קבוצת מצדה · י.ר מצדה בע״מ',
   credit: 'הוכן ע״י <a href="https://aura-digital.co.il" target="_blank" rel="noopener">אורה דיגיטל</a>',
+  h_founder: 'מייסד קבוצת מצדה',
   flags: ['ישראל','יוון','איטליה','איחוד האמירויות','ארצות הברית','אנגליה','פורטוגל','קפריסין']
 },
 
@@ -222,6 +223,7 @@ en: {
   a_btn: 'Accessibility menu', a_t: 'Accessibility', a_big: 'Larger text', a_con: 'High contrast', a_links: 'Highlight links', a_still: 'Stop animations', a_reset: 'Reset',
   foot: 'Roei Yehuda · Founder of Masada Group · Y.R Masada Ltd',
   credit: 'Made by <a href="https://aura-digital.co.il" target="_blank" rel="noopener">AURA Digital</a>',
+  h_founder: 'Founder of Masada Group',
   flags: ['Israel','Greece','Italy','UAE','USA','England','Portugal','Cyprus']
 }
 };

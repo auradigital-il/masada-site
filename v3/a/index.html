@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>רועי יהודה · תיווך נדל״ן</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;700;900&family=Montserrat:wght@200;300;400&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;700;900&family=Montserrat:wght@200;300;400&family=Mrs+Saint+Delafield&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="../../media/roei.jpg">
 <link rel="stylesheet" href="../core.css?v=25">
 <style>
@@ -126,6 +126,27 @@ html[dir=ltr] .tagx{left:auto;right:14px}
 .nogl #gl{display:none}
 .nogl body{background:radial-gradient(ellipse at 50% 30%,#1a1712,var(--bg) 70%)}
 .hs .hcard{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* השם בפתיחה: גופן סריף עדין במקום החתימה, ושורת "מייסד קבוצת מצדה" */
+.hero .hname{display:inline-block;font:300 clamp(64px,6.6vw,124px)/1.02 'Cormorant Garamond',serif;letter-spacing:.01em;direction:ltr;unicode-bidi:isolate;white-space:nowrap;padding:.06em 0 .1em}
+.hero .founder{margin-top:10px;font-size:clamp(15px,1.15vw,18px);letter-spacing:.06em;color:var(--acc2);display:flex;align-items:center;gap:12px}
+.hero .founder::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--acc))}
+@media(max-width:900px){.hero .hname{font-size:min(15vw,78px)}.hero .founder{justify-content:center;margin-top:6px;font-size:15px}.hero .founder::after{content:"";width:34px;height:1px;background:linear-gradient(270deg,transparent,var(--acc))}}
+/* פס רץ של המדינות (במקום המפה) */
+.flagrun{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;direction:ltr;gap:clamp(12px,2vw,22px);overflow:hidden;background:radial-gradient(120% 90% at 50% 50%,rgba(217,181,119,.10),transparent 70%)}
+.flagrun::before,.flagrun::after{content:"";position:absolute;top:0;bottom:0;width:14%;z-index:2;pointer-events:none}
+.flagrun::before{left:0;background:linear-gradient(90deg,var(--bg,#07080a),transparent)}
+.flagrun::after{right:0;background:linear-gradient(270deg,var(--bg,#07080a),transparent)}
+.fr-row{display:flex;width:max-content;direction:ltr;animation:frRun 34s linear infinite}
+.fr-row.rev{animation-direction:reverse;animation-duration:40s}
+.fr-row span{display:inline-flex;align-items:center;gap:12px;margin-inline-end:clamp(12px,1.6vw,20px);padding:10px 20px 10px 10px;border:1px solid var(--ln);border-radius:999px;background:rgba(10,11,14,.55);font-size:clamp(14px,1.2vw,17px);white-space:nowrap;color:var(--fg)}
+.fr-row img{width:34px;height:34px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(217,181,119,.5)}
+.fr-count{position:absolute;z-index:3;right:18px;bottom:14px;direction:rtl;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mu);line-height:1.25}
+.fr-count b{font:300 40px/1 'Montserrat',sans-serif;background:linear-gradient(170deg,var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes frRun{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.fr-row{animation:none}}
+html.a-still .fr-row{animation-play-state:paused}
+@media(max-width:700px){.fr-row span{padding:7px 14px 7px 7px;gap:8px}.fr-row img{width:26px;height:26px}.fr-count b{font-size:30px}}
 </style>
 </head>
 <body data-sketch="סקיצה א׳">
@@ -143,7 +164,8 @@ html[dir=ltr] .tagx{left:auto;right:14px}
   <section class="hero">
     <div class="txt">
       <span class="cap fx-h" data-t="h_kicker"></span>
-      <h1 class="fx-h"><span class="sr" data-t="brand"></span><span class="sig gold" aria-hidden="true">Roei Yehuda</span></h1>
+      <h1 class="fx-h"><span class="sr" data-t="brand"></span><span class="hname gold" aria-hidden="true">Roei Yehuda</span></h1>
+      <p class="founder fx-h" data-t="h_founder"></p>
       <p class="role fx-h" data-t="h_role"></p>
       <p class="line fx-h" data-t="h_line"></p>
     </div>
@@ -316,10 +338,19 @@ html[dir=ltr] .tagx{left:auto;right:14px}
 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="../content.js?v=13"></script>
+<script src="../content.js?v=14"></script>
 <script src="../legal.js?v=1"></script>
 <script src="../core.js?v=17"></script>
-<script src="../worldmap.js?v=3"></script>
+<script>
+/* סקיצה א׳: פס רץ של 8 המדינות במקום מפת העולם */
+(() => { const C = ['il','gr','it','ae','us','gb','pt','cy'];
+  const draw = () => { const T = window.ROEI_T, L = (window.ROEI && ROEI.lang) || document.documentElement.lang || 'he', n = (T[L] || T.he).flags;
+    const items = C.map((c, i) => `<span><img src="https://flagcdn.com/w80/${c}.png" alt="" loading="lazy">${n[i]}</span>`).join('');
+    const items2 = C.slice(4).concat(C.slice(0, 4)).map(c => C.indexOf(c)).map(i => `<span><img src="https://flagcdn.com/w80/${C[i]}.png" alt="" loading="lazy">${n[i]}</span>`).join('');
+    document.querySelectorAll('[data-worldmap]').forEach(b => { b.className = 'flagrun'; b.removeAttribute('data-worldmap'); });
+    document.querySelectorAll('.flagrun').forEach(b => { b.innerHTML = `<div class="fr-row" aria-hidden="true">${items}${items}</div><div class="fr-row rev" aria-hidden="true">${items2}${items2}</div><div class="fr-count"><b>8</b><span>${L === 'he' ? 'מדינות<br>רשת קשרים אחת' : 'countries<br>one network'}</span></div>`; }); };
+  draw(); addEventListener('roei:lang', draw); })();
+</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module" src="world.js?v=4"></script>
 </body>
