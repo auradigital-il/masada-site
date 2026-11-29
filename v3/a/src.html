@@ -162,6 +162,8 @@ footer .fphone{display:inline-block;margin:0 0 14px;font-size:18px;font-weight:7
 #p-broker .st-wrap{margin-top:clamp(40px,6vw,80px)}
 #p-broker .st-h{font-size:clamp(28px,3vw,42px);margin:0 0 8px}
 #p-broker .st-em{font-weight:800;color:var(--acc2)}
+.home-fr{margin:22px 0 0}
+.hi .br-img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 </style>
 </head>
 <body data-sketch="סקיצה א׳">
@@ -210,6 +212,9 @@ footer .fphone{display:inline-block;margin:0 0 14px;font-size:18px;font-weight:7
   const draw = () => { const T = window.ROEI_T, L = (window.ROEI && ROEI.lang) || document.documentElement.lang || 'he', n = (T[L] || T.he).flags;
     const items = C.map((c, i) => `<span><img src="https://flagcdn.com/w80/${c}.png" alt="" loading="lazy">${n[i]}</span>`).join('');
     const items2 = C.slice(4).concat(C.slice(0, 4)).map(c => C.indexOf(c)).map(i => `<span><img src="https://flagcdn.com/w80/${C[i]}.png" alt="" loading="lazy">${n[i]}</span>`).join('');
+    // דף הבית: הפס הרץ מתחת לשורת המספרים, ובשורת התיווך תמונה במקום משבצת הדגלים
+    const hs = document.querySelector('.hstats'); if (hs && !document.querySelector('.home-fr')) hs.insertAdjacentHTML('afterend', '<div class="fr-line home-fr"></div>');
+    document.querySelectorAll('[data-worldmap]').forEach(b => { b.outerHTML = '<img src="../../media/t/roei-ai-poster.jpg" alt="" loading="lazy" class="br-img">'; });
     // בעמוד התיווך: אותו פס רץ במקום רשימת הדגלים
     document.querySelectorAll('.page [data-flags]').forEach(b => { b.removeAttribute('data-flags'); b.className = 'fr-line'; });
     document.querySelectorAll('.fr-line').forEach(b => { b.innerHTML = `<div class="fr-row" aria-hidden="true">${items}${items}</div><p class="sr">${n.join(', ')}</p>`; });
