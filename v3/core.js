@@ -143,6 +143,7 @@
     <a class="it big" href="#broker" data-mgo="broker"><span data-t="dock_broker"></span><small data-t="dock_broker_s"></small></a>
     <a class="it big" href="#renew" data-mgo="renew"><span data-t="dock_renew"></span><small data-t="dock_renew_s"></small></a>
     <a class="it big" href="#m26" data-mgo="m26"><span data-t="dock_m26"></span><small data-t="dock_m26_s"></small></a>
+    <a class="it" href="#broker" data-mgo="broker" data-mto="b-story"><span data-t="m_story"></span></a>
     <a class="it" href="#articles" data-mgo="articles"><span data-t="h_more_art"></span></a>
     <a class="it" href="#press" data-mgo="press"><span data-t="h_more_press"></span></a>
     <div class="mn-row"><a class="mn-wa" data-wa>${waIco}<span data-t="wa"></span></a><a class="mn-tel" href="tel:+972544413413"><span data-t="m_call"></span> 054-4413413</a></div>
