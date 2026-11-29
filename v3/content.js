@@ -274,7 +274,8 @@ Object.assign(window.ROEI_T.he, {
   m_h: 'M26.CO.IL<br><b>מציאות נדל״ן</b><br>למשקיעים בלבד ולקהילה סגורה',
   m_lead: 'קבוצת מצדה והשותפים העסקיים שלה מפעילים את האתר<br>המעניק למשקיעים הזדמנות למידע על עסקאות Off-Market',
   m_p: 'הזדמנויות נדל״ן אמיתיות בארץ ובעולם<br>שלא מפורסמות ולא יפורסמו בשום מקום אחר<br>באתר תמצאו עסקאות Presale, עסקאות Off-Market ועסקאות בין חברים<br>כל עסקה שעולה לאתר היא עסקה חד פעמית, במלאי מוגבל<br>ורק עבור חברי הקבוצה הסגורה שמקבלים סיסמה לאתר',
-  m_enter: 'לאתר M26', m_pass: 'לקבלת סיסמה לאתר'
+  m_enter: 'לאתר M26', m_pass: 'לקבלת סיסמה לאתר',
+  b_vid: 'סרטון תדמית · כאן ייכנס סרטון שתשלח'
 });
 Object.assign(window.ROEI_T.en, {
   wa: 'Click here for a direct message',
@@ -321,5 +322,6 @@ Object.assign(window.ROEI_T.en, {
   m_h: 'M26.CO.IL<br><b>Real estate bargains</b><br>for investors and a closed community only',
   m_lead: 'Masada Group and its business partners operate the site<br>giving investors access to off-market deals',
   m_p: 'Real opportunities in Israel and worldwide<br>that are not and will not be published anywhere else<br>Presale, off-market and friends-only deals<br>Every deal is one-time, in limited supply<br>and only for members of the closed group who receive a password',
-  m_enter: 'To the M26 site', m_pass: 'Get a password'
+  m_enter: 'To the M26 site', m_pass: 'Get a password',
+  b_vid: 'Brand film · the video you send will go here'
 });
