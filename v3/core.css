@@ -314,3 +314,8 @@ html[dir=rtl] .cform input[type=tel]{text-align:right}
 .thx p{margin:12px 0 26px;color:var(--mu);line-height:1.6}
 @keyframes thxIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.thx{animation:none}}
+
+/* וואטסאפ צף עם הכיתוב "לחצו פה להודעה ישירה" בכל המסכים */
+@media(max-width:1100px){.waf span{display:inline}.waf{width:auto;padding:0 18px 0 14px}}
+@media(max-width:700px){.waf{height:46px;width:auto;padding:0 14px 0 11px;gap:7px;font-size:13px}.waf svg{width:21px;height:21px}
+  html.paged .waf.mini{width:40px;padding:0}html.paged .waf.mini span{display:none}}

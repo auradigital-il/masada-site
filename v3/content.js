@@ -227,3 +227,99 @@ en: {
   flags: ['Israel','Greece','Italy','UAE','USA','England','Portugal','Cyprus']
 }
 };
+
+/* ---------- תיקונים של רועי (29.11.2026): גוברים על הטקסטים למעלה ---------- */
+Object.assign(window.ROEI_T.he, {
+  wa: 'לחצו פה להודעה ישירה',
+  dock_broker: 'תיווך נדל״ן', dock_broker_s: 'ועסקים בארץ ובעולם',
+  dock_renew: 'פינוי בינוי', dock_renew_s: 'התחדשות עירונית',
+  dock_m26: 'M26', dock_m26_s: 'הזדמנויות לקהילה סגורה',
+  h_tag: 'הצל שמאחורי העסקאות', h_founder: 'מייסד קבוצת מצדה', h_kicker: 'REAL ESTATE · SINCE 2008',
+  st1: 'שנות ניסיון<br>ואלפי עסקאות נדל״ן', st2: 'פרויקטים של<br>פינוי בינוי', st3: 'מדינות עם<br>קשרים ענפים',
+  s_h1: 'תיווך נדל״ן ועסקים<br><b>בארץ ובעולם</b>', s_p1: 'מי שמכיר את כל השחקנים<br>קובע את כללי המשחק', s_b1: 'לחצו לעמוד התיווך',
+  s_k2: '02 · PINUI BINUI', s_h2: 'פינוי בינוי<br><b>והתחדשות עירונית</b>', s_p2: 'החברה החזקה בישראל לארגון וגיבוש דיירים<br>16 פרויקטים בתהליך, 2 מהם כבר אוכלסו', s_b2: 'לחצו לעמוד פינוי בינוי',
+  s_h3: 'M26<br><b>הזדמנויות נדל״ן</b><br>לקהילה סגורה', s_p3: 'עסקאות Off-Market ו־Presale<br>שלא יפורסמו בשום מקום אחר', s_b3: 'לחצו לעמוד M26',
+  b_h: 'עסקאות גדולות<br><b>נסגרות בלחישה</b>',
+  b_p: 'מתווך ותיק ומנוסה בלב הנדל״ן הישראלי<br>מהמובילים בענף לתיווך נכסים פרטיים ומסחריים, כולל תיווך עסקי (Business Brokerage)<br>מביא איתי למעלה מ־20 שנות ניסיון בתיווך נדל״ן פרטי ומסחרי<br>לצד חיבורים עסקיים בין בכירים מהמשק הישראלי<br>באמצעות רשת קשרים חובקת עולם, ובדיסקרטיות מוחלטת',
+  b_story: '<h3 class="st-h">הסיפור שלי</h3>'
+    + '<p class="lead">הסיפור שלי לא התחיל מנדל״ן<br><b class="gold">הוא התחיל מאנשים</b></p>'
+    + '<p>אומרים שזיווגים נעשים בשמיים, אבל מישהו צריך לעזור להם להיפגש<br>כך שידכתי וחיתנתי זוגות, גישרתי בין קבוצות, וחיברתי בין אנשים שלא ידעו שהם צריכים זה את זה, עד שהפגשתי ביניהם</p>'
+    + '<p>הבנתי מהר שהערך המוסף שלי בעולם הוא לקרב לבבות ולחבר קצוות<br>קצוות של אנשים, עסקים ונכסים<br>מרגישים את זה בבטן ובלב, ואז מצליבים מידע עד שהחיבור הופך לשלם</p>'
+    + '<p>אני מחבר הספר ״כוח הבחירה״<br>ספר פילוסופי המעמיד לנו מראה לגבי הייעוד האמיתי שלנו בחיים</p>'
+    + '<p>בעבר שיחקתי כדורגל בכמה קבוצות, גם בליגות הבכירות בישראל, ובהן קבוצת הבית שלי, מכבי נתניה<br>שם למדתי מהי התמדה, והיכולת לקום על הרגליים ולרוץ קדימה בכל הכוח גם בזמן משבר<br>הספורט לימד אותי את המושג שמלווה אותי עד היום: ניצחון הרוח על הגוף</p>'
+    + '<h3>האיש שמאחורי העסקאות</h3>'
+    + '<p>אני נשוי פלוס ארבע, גר בעיר ימים בנתניה, פעיל חברתי, יזם בנפשי, חובב פילוסופיה, ריצה ושחייה<br>בשעות הפנאי אני עובד אדמה ומטפח צמחים ועצים<br>מגשים חלומות, מקרב לבבות, וסוגר את העסקאות בשקט כי עסקה טובה לא זקוקה לרעש</p>'
+    + '<p>האנשים הפועלים סביב קבוצת מצדה, שהקמתי ב־2008, נבחרו בקפידה רבה וצועדים לצידי שנים רבות</p>'
+    + '<h3 class="st-em">ומה זה אומר עבורכם?</h3>'
+    + '<p>כשאתם פונים אליי אתם מקבלים כמעט שני עשורים של ניסיון<br>ראייה רחבה על החיים שחורגת מעבר לעסקה<br>ואדם שמאמין שכל חיבור נכון נולד מהבנה עמוקה של אנשים</p>'
+    + '<p class="q2">אתם לא מקבלים שירות<br><b>אתם מקבלים אותי</b><br>באופן אישי, עד שתצאו מרוצים</p>',
+  r_k: '02 · PINUI BINUI · URBAN RENEWAL',
+  r_h: 'החברה החזקה בישראל<br><b>לארגון וגיבוש דיירים</b><br>בהתחדשות עירונית',
+  r_lead: 'מחלקת ההתחדשות העירונית שלנו מהמובילות בישראל בתחום<br>16 פרויקטים בתהליך, מהם 2 שכבר אוכלסו<br>אנו מלווים את התהליך כולו, משלב בחינת כדאיות הפרויקט, דרך הקמת נציגות הדיירים ועד לבחירת היזם המבצע',
+  r_p: '<p>תהליך התחדשות עירונית הוא תהליך מורכב הדורש ידע וניסיון<br>כדי להביא להצלחה ולקידום מוצלח של פרויקטים מסוג זה, יש להיעזר בשירותיה של חברה מארגנת</p>'
+    + '<h3>התחדשות עירונית עושים רק איתנו</h3>'
+    + '<p>קבוצת מצדה מתמחה בניהול, גיבוש והובלת פרויקטים של התחדשות עירונית ופינוי בינוי<br>ומייצגת את בעלי הדירות, החל משלב הרעיון ועד למסירת הדירות החדשות</p>'
+    + '<p>פרויקטים של התחדשות עירונית מורכבים ברובם, ודורשים התארגנות וקבלת החלטות משותפות של בעלי הנכסים<br>חברתנו פועלת מטעם ולמען הדיירים, כדי למקסם את התמורה שתינתן לבעלי הנכסים ולגרום לפרויקט לרקום עור וגידים</p>'
+    + '<p><b>הזמן של כל אחד מכם יקר</b><br>אנחנו רצים עבורכם ומקרבים אתכם אל הדירה החדשה</p>',
+  r_zero_b: 'בלי שאתם משלמים על השירות שלנו',
+  r_zero_s: 'אנו מחויבים לכם, בעלי הנכסים, ועובדים מטעמכם ולמענכם לאורך כל התהליך<br>בשקיפות מלאה ובמקצועיות של מעל 20 שנות ניסיון<br>ומשיגים עבורכם את התמורה הטובה ביותר מהיזם',
+  r_role_h: 'תפקידה של החברה המנהלת',
+  r_role: '<p>הדרך אל הגשמת החלום מצריכה זמן רב והמון בירוקרטיה<br>מאות שעות עבודה מול דיירים, עורכי דין ויזמים</p><p>כדי לצלוח את הדרך בצורה הטובה ביותר, צריך גורם חיצוני מנהל מטעם בעלי הדירות<br>שינצח על תזמורת בעלי האינטרסים בפרויקט, ובראשם בעלי הדירות והיזם</p><p><b>וזהו תפקידנו</b><br>ואת השכר שלנו ישלם רק היזם שייבחר</p>',
+  r_steps_h: 'לפניכם השלבים לפרויקט מוצלח',
+  r_steps: '<li>פגישת היכרות ראשונית עם דיירי הבניין, בדיקת נכונות של בעלי הדירות לקידום הפרויקט והסבר על התהליך</li><li>בחינת היתכנות ראשונית לפרויקט התחדשות עירונית, ברמה התכנונית וברמה הכלכלית</li><li>מינוי נציגות דיירים ומינוי החברה המארגנת</li><li>בדיקת זכויות הבנייה בפן המשפטי והכלכלי</li><li>מינוי עורך דין מייצג לדיירים, מפקח בנייה ובעלי מקצוע נוספים לפי הצורך</li><li>כתיבת מכרז יזמים הכולל את דרישות בעלי הדירות: מפרט הבנייה, הגנות משפטיות, תמורות לדייר ועוד</li><li>יציאה למכרז באישור נציגות הדיירים, ופנייה ליזמים רלוונטיים לפי גודל הפרויקט ומיקומו</li><li>קבלת ההצעות, דירוג ההצעות ובקשת שיפורים מיזמים רלוונטיים</li><li>חתימת הסכם מפורט עם היזם שנבחר ע״י נציגות הדיירים, שהצעתו הטובה ביותר לכלל הדיירים, בשקיפות מלאה</li><li>פיקוח מטעם הדיירים על התכנון, הבנייה בפועל, מסירת הדירות ושנת הבדק</li>',
+  r_int_h: 'דואגים לאינטרס של בעלי הדירות',
+  r_int: 'אנו כאן כדי להשיג עבורכם את המיטב, ולהביא לפרויקט מוצלח עם ערך מקסימלי לכל נכס ולפרויקט כולו<br>אנו מתגאים בניהול מכרז יזמים וקבלנים שמעביר את הכוח אליכם, בעלי הנכסים<br>ומאפשר לכם לבחור בין כמה תוכניות, יזמים וקבלנים<br>ולהגיע לבחירה המוצלחת ביותר, עם הערך המקסימלי והביצוע האיכותי ביותר לפרויקט שלכם',
+  f_k: 'CONTACT', f_h: 'מעוניינים בפינוי בינוי<br><b>בבניין שלכם?</b>', f_p: 'השאירו פרטים ונחזור אליכם', f_city: 'כתובת ועיר הנכס',
+  m_k: '03 · M26.CO.IL',
+  m_h: 'M26.CO.IL<br><b>מציאות נדל״ן</b><br>למשקיעים בלבד ולקהילה סגורה',
+  m_lead: 'קבוצת מצדה והשותפים העסקיים שלה מפעילים את האתר<br>המעניק למשקיעים הזדמנות למידע על עסקאות Off-Market',
+  m_p: 'הזדמנויות נדל״ן אמיתיות בארץ ובעולם<br>שלא מפורסמות ולא יפורסמו בשום מקום אחר<br>באתר תמצאו עסקאות Presale, עסקאות Off-Market ועסקאות בין חברים<br>כל עסקה שעולה לאתר היא עסקה חד פעמית, במלאי מוגבל<br>ורק עבור חברי הקבוצה הסגורה שמקבלים סיסמה לאתר',
+  m_enter: 'לאתר M26', m_pass: 'לקבלת סיסמה לאתר'
+});
+Object.assign(window.ROEI_T.en, {
+  wa: 'Click here for a direct message',
+  dock_broker: 'Brokerage', dock_broker_s: '& business, worldwide',
+  dock_renew: 'Pinui Binui', dock_renew_s: 'Urban renewal',
+  dock_m26: 'M26', dock_m26_s: 'A closed community',
+  h_tag: 'The shadow behind the deals', h_founder: 'Founder of Masada Group', h_kicker: 'REAL ESTATE · SINCE 2008',
+  st1: 'years of experience<br>& thousands of deals', st2: 'Pinui Binui<br>projects', st3: 'countries with<br>deep connections',
+  s_h1: 'Real estate & business brokerage<br><b>in Israel and worldwide</b>', s_p1: 'Whoever knows all the players<br>sets the rules of the game', s_b1: 'To the brokerage page',
+  s_k2: '02 · PINUI BINUI', s_h2: 'Pinui Binui<br><b>& urban renewal</b>', s_p2: 'Israel’s strongest company for organizing tenants<br>16 projects in progress, 2 already occupied', s_b2: 'To the Pinui Binui page',
+  s_h3: 'M26<br><b>Real estate opportunities</b><br>for a closed community', s_p3: 'Off-market and presale deals<br>that won’t be published anywhere else', s_b3: 'To the M26 page',
+  b_h: 'Big deals<br><b>close in a whisper</b>',
+  b_p: 'A seasoned, experienced broker at the heart of Israeli real estate<br>Among the leaders in private and commercial brokerage, including Business Brokerage<br>I bring over 20 years of experience in private and commercial real estate brokerage<br>alongside business connections between senior figures in the Israeli economy<br>through a worldwide network, with absolute discretion',
+  b_story: '<h3 class="st-h">My story</h3>'
+    + '<p class="lead">My story didn’t start with real estate<br><b class="gold">It started with people</b></p>'
+    + '<p>They say matches are made in heaven, but someone has to help them meet<br>So I matched and married couples, bridged between groups, and connected people who didn’t know they needed each other, until I brought them together</p>'
+    + '<p>I quickly understood that my added value in the world is bringing hearts closer and connecting ends<br>Ends of people, businesses and properties<br>You feel it in your gut and heart, then cross-check the facts until the connection is complete</p>'
+    + '<p>I’m the author of “The Power of Choice”<br>A philosophical book that holds up a mirror to our true purpose in life</p>'
+    + '<p>I used to play football for several clubs, including in Israel’s top leagues and my home club, Maccabi Netanya<br>There I learned perseverance, and how to get back on my feet and run forward with all my strength, even in a crisis<br>Sport taught me the idea that guides me to this day: the victory of spirit over body</p>'
+    + '<h3>The man behind the deals</h3>'
+    + '<p>I’m married with four children and live in the seaside city of Netanya<br>Socially active, an entrepreneur at heart, a lover of philosophy, running and swimming<br>In my free time I work the land and grow plants and trees<br>I make dreams come true, bring hearts closer, and close deals quietly, because a good deal doesn’t need noise</p>'
+    + '<p>The people around Masada Group, which I founded in 2008, were chosen with great care and have walked beside me for many years</p>'
+    + '<h3 class="st-em">What does it mean for you?</h3>'
+    + '<p>When you reach out to me, you get almost two decades of experience<br>A wide view of life that goes beyond the deal<br>And a person who believes every right connection is born from a deep understanding of people</p>'
+    + '<p class="q2">You don’t get a service<br><b>You get me</b><br>Personally, until you’re satisfied</p>',
+  r_k: '02 · PINUI BINUI · URBAN RENEWAL',
+  r_h: 'Israel’s strongest company<br><b>for organizing tenants</b><br>in urban renewal',
+  r_lead: 'Our urban renewal department is among the leaders in Israel<br>16 projects in progress, 2 of them already occupied<br>We guide the entire process, from feasibility, through forming the tenants’ committee, to choosing the developer',
+  r_p: '<p>Urban renewal is a complex process that requires knowledge and experience<br>To succeed and move such projects forward, you need an organizing company</p>'
+    + '<h3>Urban renewal, only with us</h3>'
+    + '<p>Masada Group specializes in managing, organizing and leading urban renewal and Pinui Binui projects<br>representing the owners from the idea stage until the new apartments are handed over</p>'
+    + '<p>Most urban renewal projects are complex and require joint decisions by the owners<br>We work on behalf of and for the tenants, to maximize their consideration and bring the project to life</p>'
+    + '<p><b>Your time is valuable</b><br>We run for you and bring you closer to your new home</p>',
+  r_zero_b: 'And you pay nothing for our service',
+  r_zero_s: 'We are committed to you, the owners, and work on your behalf throughout the process<br>with full transparency and over 20 years of professional experience<br>securing the best possible consideration from the developer',
+  r_role_h: 'The role of the managing company',
+  r_role: '<p>The road to the dream takes a long time and a lot of bureaucracy<br>Hundreds of hours with tenants, lawyers and developers</p><p>To get through it in the best way, you need an external manager on behalf of the owners<br>who conducts the orchestra of interests, led by the owners and the developer</p><p><b>That is our role</b><br>and only the chosen developer pays our fee</p>',
+  r_steps_h: 'The steps to a successful project',
+  r_steps: '<li>An introductory meeting with the tenants, checking their willingness and explaining the process</li><li>Initial planning and economic feasibility check</li><li>Appointing a tenants’ committee and the organizing company</li><li>Checking building rights, legally and economically</li><li>Appointing the tenants’ lawyer, a construction supervisor and other professionals as needed</li><li>Writing a developers’ tender with the owners’ requirements: specifications, legal protections, consideration and more</li><li>Launching the tender with the committee’s approval and approaching relevant developers</li><li>Receiving, ranking and improving the offers</li><li>Signing a detailed agreement with the developer chosen by the committee, with full transparency</li><li>Supervising planning, construction, handover and the warranty year on behalf of the tenants</li>',
+  r_int_h: 'Protecting the owners’ interest',
+  r_int: 'We are here to get you the best, and a successful project with maximum value for every property<br>We take pride in running developer and contractor tenders that shift the power to you, the owners<br>letting you choose between several plans, developers and contractors<br>and reach the best choice, with maximum value and the highest quality execution',
+  f_k: 'CONTACT', f_h: 'Interested in Pinui Binui<br><b>for your building?</b>', f_p: 'Leave your details and we’ll get back to you', f_city: 'Property address and city',
+  m_k: '03 · M26.CO.IL',
+  m_h: 'M26.CO.IL<br><b>Real estate bargains</b><br>for investors and a closed community only',
+  m_lead: 'Masada Group and its business partners operate the site<br>giving investors access to off-market deals',
+  m_p: 'Real opportunities in Israel and worldwide<br>that are not and will not be published anywhere else<br>Presale, off-market and friends-only deals<br>Every deal is one-time, in limited supply<br>and only for members of the closed group who receive a password',
+  m_enter: 'To the M26 site', m_pass: 'Get a password'
+});

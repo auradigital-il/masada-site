@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;700;900&family=Montserrat:wght@200;300;400&family=Mrs+Saint+Delafield&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="../../media/roei.jpg">
-<link rel="stylesheet" href="../core.css?v=25">
+<link rel="stylesheet" href="../core.css?v=26">
 <style>
 :root{--r:22px;--hw1:200;--bg:#07080A;--panel:#0E1013;--fg:#F1EBE0;--mu:rgba(241,235,224,.62);--ln:rgba(217,181,119,.3);--acc:#D9B577;--acc2:#F6E3B6;--acc3:#A57A3C;--acc-fg:#14100a;--fa:rgba(241,235,224,.1)}
 body{font-family:'Heebo',system-ui,sans-serif;font-weight:300;background:var(--bg);color:var(--fg);line-height:1.75;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -150,6 +150,18 @@ html.a-still .fr-row{animation-play-state:paused}
 .page .grid2>.body{min-width:0}
 .fr-line{position:relative;overflow:hidden;width:100%;max-width:100%;min-width:0;direction:ltr;margin:26px 0 6px;padding:4px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .fr-line .fr-row{animation-duration:30s}
+
+/* תיקונים של רועי: שורת "הצל שמאחורי העסקאות" בזהב, מייסד בלבן עם קווים, ושנת הייסוד מתחת */
+.hero .htag{margin-top:6px;font:400 clamp(20px,1.9vw,30px)/1.3 'Heebo',sans-serif;letter-spacing:.01em}
+.hero .founder{color:var(--fg);margin-top:16px}
+.hero .founder::after{content:"";width:34px;height:1px;background:linear-gradient(270deg,transparent,var(--acc))}
+.hero .hk{margin-top:16px}
+@media(max-width:900px){.hero .htag{font-size:20px}.hero .hk{margin-top:12px}}
+footer .fphone{display:inline-block;margin:0 0 14px;font-size:18px;font-weight:700;letter-spacing:.04em;color:var(--acc2)}
+.fbrand{justify-content:center}
+#p-broker .st-wrap{margin-top:clamp(40px,6vw,80px)}
+#p-broker .st-h{font-size:clamp(28px,3vw,42px);margin:0 0 8px}
+#p-broker .st-em{font-weight:800;color:var(--acc2)}
 </style>
 </head>
 <body data-sketch="סקיצה א׳">
@@ -166,11 +178,10 @@ html.a-still .fr-row{animation-play-state:paused}
 <main class="home">
   <section class="hero">
     <div class="txt">
-      <span class="cap fx-h" data-t="h_kicker"></span>
       <h1 class="fx-h"><span class="sr" data-t="brand"></span><span class="hname gold" aria-hidden="true">Roei Yehuda</span></h1>
+      <p class="htag gold fx-h" data-t="h_tag"></p>
       <p class="founder fx-h" data-t="h_founder"></p>
-      <p class="role fx-h" data-t="h_role"></p>
-      <p class="line fx-h" data-t="h_line"></p>
+      <span class="cap hk fx-h" data-t="h_kicker"></span>
     </div>
     <div class="hface" id="hface"><img src="../../media/roei.jpg" alt="רועי יהודה"></div>
     <a class="pick" href="#" data-scroll data-t="h_pick"></a>
@@ -198,11 +209,6 @@ html.a-still .fr-row{animation-play-state:paused}
     <div class="ht"><span class="cap" data-t="s_k3"></span><h2 data-t="s_h3"></h2><p data-t="s_p3"></p><a class="btn" href="#m26" data-go="m26"><span data-t="s_b3"></span></a></div>
   </article>
 
-  <article class="hrow rv">
-    <a class="hi story-hi" href="#story" data-go="story" tabindex="-1" aria-hidden="true" style="aspect-ratio:16/10"><img src="../../media/roei-suit.jpg" alt="" loading="lazy"></a>
-    <div class="ht"><span class="cap" data-t="st_k"></span><h2 data-t="st_h"></h2><p data-t="st_p"></p><a class="btn" href="#story" data-go="story"><span data-t="st_b"></span></a></div>
-  </article>
-
   <div class="hduo">
     <a class="hcard rv" href="#articles" data-go="articles"><span class="cap" data-t="art_k"></span><h3 data-t="art_h"></h3><p data-t="s_p4"></p><span class="go" data-t="s_b4"></span></a>
     <a class="hcard rv" href="#press" data-go="press"><span class="cap" data-t="press_k"></span><h3 data-t="press_h"></h3><p data-t="s_p5"></p><span class="go" data-t="s_b5"></span></a>
@@ -212,8 +218,9 @@ html.a-still .fr-row{animation-play-state:paused}
 </main>
 <footer>
   <div class="fsig"><span class="sig gold" aria-hidden="true">Roei Yehuda</span>
-    <div class="fbrand"><b data-t="brand"></b><i aria-hidden="true"></i><span class="mlogo"><img src="../../media/logo-light.svg" alt="קבוצת מצדה"><span>MASADA GROUP</span></span></div></div>
+    <div class="fbrand"><span class="mlogo"><img src="../../media/logo-light.svg" alt="קבוצת מצדה"><span>MASADA GROUP</span></span></div></div>
   <div class="socials" data-socials></div>
+  <a class="fphone" href="tel:+972544413413" dir="ltr">054-4413413</a>
   <p data-t="foot"></p>
   <p class="flinks" data-t="foot_links"></p>
   <p class="credit" data-t="credit"></p>
@@ -227,15 +234,14 @@ html.a-still .fr-row{animation-play-state:paused}
     <div class="grid2">
       <div class="media rv" data-vctl><video src="../../media/roei-ai-d.mp4" data-poster="../../media/roei-ai-poster.jpg" muted loop playsinline preload="none" data-auto></video><span class="tag" data-t="b_vid"></span></div>
       <div class="body rv">
-        <p class="lead" data-t="b_lead"></p>
-        <p data-t="b_p"></p>
-        <ul class="pills" data-t="b_pill"></ul>
+        <p class="lead" data-t="b_p"></p>
         <div data-flags></div>
-        <p class="q" data-t="b_p2"></p>
-        <p class="q2" data-t="b_q"></p>
       </div>
     </div>
-    <div class="formbox rv" id="broker-form"><div><span class="cap" data-t="bf_k"></span><h3 class="fh" data-t="bf_h"></h3><p data-t="bf_p"></p></div><div data-form="t_broker"></div></div>
+    <div class="grid2 story-grid st-wrap">
+      <div class="media rv story-ph"><img loading="lazy" src="../../media/roei-suit.jpg" alt="רועי יהודה"></div>
+      <div class="body rv story" data-t="b_story"></div>
+    </div>
   </div>
 </section>
 
@@ -274,18 +280,6 @@ html.a-still .fr-row{animation-play-state:paused}
       </div>
       <div class="media rv m26img"><img loading="lazy" src="../../media/m26-logo.jpg" alt="M26 Off-Market Pre-Sale"></div>
     </div>
-  </div>
-</section>
-
-<section class="page" id="p-story" aria-labelledby="hst">
-  <div class="in-wrap">
-    <button class="close rv" type="button" data-close data-t="back"></button>
-    <header class="pg-head rv"><span class="cap" data-t="st_k"></span><h2 id="hst" tabindex="-1" data-t="st_h"></h2></header>
-    <div class="grid2 story-grid">
-      <div class="media rv story-ph"><img loading="lazy" src="../../media/roei-suit.jpg" alt="רועי יהודה"></div>
-      <div class="body rv story" data-t="story"></div>
-    </div>
-    <div class="formbox endcta rv"><div><span class="cap" data-t="cta_k"></span><h3 class="fh" data-t="cta_h"></h3><p data-t="cta_p"></p></div><div class="acts"><a class="btn" data-wa><span data-t="cta_wa"></span></a><a class="btn gh" href="tel:+972544413413" dir="ltr">054-4413413</a></div></div>
   </div>
 </section>
 
@@ -341,9 +335,9 @@ html.a-still .fr-row{animation-play-state:paused}
 
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="../content.js?v=14"></script>
+<script src="../content.js?v=15"></script>
 <script src="../legal.js?v=1"></script>
-<script src="../core.js?v=17"></script>
+<script src="../core.js?v=18"></script>
 <script>
 /* סקיצה א׳: פס רץ של 8 המדינות במקום מפת העולם */
 (() => { const C = ['il','gr','it','ae','us','gb','pt','cy'];
@@ -358,6 +352,6 @@ html.a-still .fr-row{animation-play-state:paused}
   draw(); addEventListener('roei:lang', draw); })();
 </script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
-<script type="module" src="world.js?v=5"></script>
+<script type="module" src="world.js?v=6"></script>
 </body>
 </html>
