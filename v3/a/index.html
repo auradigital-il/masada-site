@@ -147,6 +147,9 @@ html[dir=ltr] .tagx{left:auto;right:14px}
 @media(prefers-reduced-motion:reduce){.fr-row{animation:none}}
 html.a-still .fr-row{animation-play-state:paused}
 @media(max-width:700px){.fr-row span{padding:7px 14px 7px 7px;gap:8px}.fr-row img{width:26px;height:26px}.fr-count b{font-size:30px}}
+.page .grid2>.body{min-width:0}
+.fr-line{position:relative;overflow:hidden;width:100%;max-width:100%;min-width:0;direction:ltr;margin:26px 0 6px;padding:4px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.fr-line .fr-row{animation-duration:30s}
 </style>
 </head>
 <body data-sketch="סקיצה א׳">
@@ -347,11 +350,14 @@ html.a-still .fr-row{animation-play-state:paused}
   const draw = () => { const T = window.ROEI_T, L = (window.ROEI && ROEI.lang) || document.documentElement.lang || 'he', n = (T[L] || T.he).flags;
     const items = C.map((c, i) => `<span><img src="https://flagcdn.com/w80/${c}.png" alt="" loading="lazy">${n[i]}</span>`).join('');
     const items2 = C.slice(4).concat(C.slice(0, 4)).map(c => C.indexOf(c)).map(i => `<span><img src="https://flagcdn.com/w80/${C[i]}.png" alt="" loading="lazy">${n[i]}</span>`).join('');
+    // בעמוד התיווך: אותו פס רץ במקום רשימת הדגלים
+    document.querySelectorAll('.page [data-flags]').forEach(b => { b.removeAttribute('data-flags'); b.className = 'fr-line'; });
+    document.querySelectorAll('.fr-line').forEach(b => { b.innerHTML = `<div class="fr-row" aria-hidden="true">${items}${items}</div><p class="sr">${n.join(', ')}</p>`; });
     document.querySelectorAll('[data-worldmap]').forEach(b => { b.className = 'flagrun'; b.removeAttribute('data-worldmap'); });
     document.querySelectorAll('.flagrun').forEach(b => { b.innerHTML = `<div class="fr-row" aria-hidden="true">${items}${items}</div><div class="fr-row rev" aria-hidden="true">${items2}${items2}</div><div class="fr-count"><b>8</b><span>${L === 'he' ? 'מדינות<br>רשת קשרים אחת' : 'countries<br>one network'}</span></div>`; }); };
   draw(); addEventListener('roei:lang', draw); })();
 </script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
-<script type="module" src="world.js?v=4"></script>
+<script type="module" src="world.js?v=5"></script>
 </body>
 </html>
