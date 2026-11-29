@@ -230,7 +230,7 @@ en: {
 
 /* ---------- תיקונים של רועי (29.11.2026): גוברים על הטקסטים למעלה ---------- */
 Object.assign(window.ROEI_T.he, {
-  wa: 'לחצו פה להודעה ישירה',
+  wa: 'הודעה לרועי',
   dock_broker: 'תיווך נדל״ן', dock_broker_s: 'ועסקים בארץ ובעולם',
   dock_renew: 'פינוי בינוי', dock_renew_s: 'התחדשות עירונית',
   dock_m26: 'M26', dock_m26_s: 'הזדמנויות לקהילה סגורה',
@@ -278,7 +278,7 @@ Object.assign(window.ROEI_T.he, {
   b_vid: 'סרטון תדמית · כאן ייכנס סרטון שתשלח'
 });
 Object.assign(window.ROEI_T.en, {
-  wa: 'Click here for a direct message',
+  wa: 'Message Roei',
   dock_broker: 'Brokerage', dock_broker_s: '& business, worldwide',
   dock_renew: 'Pinui Binui', dock_renew_s: 'Urban renewal',
   dock_m26: 'M26', dock_m26_s: 'A closed community',
